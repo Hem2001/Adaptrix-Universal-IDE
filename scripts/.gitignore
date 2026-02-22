@@ -1,0 +1,12 @@
+# Secrets
+.env
+agent.py  # If you hardcoded the key in agent.py, ignore it or move key to .env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# System
+.DS_Store
+Thumbs.db
